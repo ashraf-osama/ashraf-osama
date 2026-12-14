@@ -10,6 +10,7 @@ I build industrial data pipelines that connect **PLCs and SCADA systems** to ent
 - 🏭 Working on plant-wide IIoT data at a steel manufacturer
 - 🔌 Connecting WinCC (OPC UA / OPC DA), InTouch (DDE), Siemens S7 PLCs and Modbus meters to MQTT
 - 📦 Store-and-forward messaging with RabbitMQ on edge gateways (Siemens IOT2050, Linux)
+- 📊 Currently learning data analysis with Python (Pandas, NumPy, visualization)
 - 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/ashraf-osama-762737240)
 
 ---
