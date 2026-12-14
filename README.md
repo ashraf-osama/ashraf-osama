@@ -58,4 +58,11 @@ I build industrial data pipelines that connect **PLCs and SCADA systems** to ent
 <img src="https://img.shields.io/badge/Profinet-0B5394?style=flat-square"/>
 <img src="https://img.shields.io/badge/DDE-0B5394?style=flat-square"/>
 
+**Data analysis (learning)**
+<br/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white"/>
+
 **PLC languages:** LAD · SCL · STL
